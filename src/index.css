@@ -1,0 +1,482 @@
+/* Tailwind CSS */
+
+@import "tailwindcss";
+
+/* Basic CSS Start */
+
+html {
+    scrollbar-width: none;
+    overflow-x: hidden;
+}
+
+html::-webkit-scrollbar {
+    display: none;
+}
+
+body {
+    overflow-x: hidden;
+    width: 100%;
+}
+
+/* Basic CSS End */
+
+/* Theme dark and light mode */
+.dark.bg-slate-50 {
+    background-color: #020617;
+}
+
+.dark {
+    color: #f1f5f9;
+}
+
+/* ---------- Backgrounds ---------- */
+.dark .bg-white {
+    background-color: #0f172a;
+}
+
+.dark .bg-slate-50 {
+    background-color: #020617;
+}
+
+.dark .bg-slate-100 {
+    background-color: #1e293b;
+}
+
+.dark .bg-gray-50 {
+    background-color: #020617;
+}
+
+.dark .bg-gray-100 {
+    background-color: #1e293b;
+}
+
+/* ---------- Text ---------- */
+.dark .text-slate-900 {
+    color: #f8fafc;
+}
+
+.dark .text-slate-800 {
+    color: #f1f5f9;
+}
+
+.dark .text-slate-700 {
+    color: #e2e8f0;
+}
+
+.dark .text-slate-600 {
+    color: #cbd5e1;
+}
+
+.dark .text-slate-500 {
+    color: #94a3b8;
+}
+
+.dark .text-blue-600 {
+    color: #60a5fa;
+}
+
+.dark .text-black {
+    color: #f8fafc;
+}
+
+/* ---------- Borders ---------- */
+.dark .border-slate-200 {
+    border-color: #334155;
+}
+
+.dark .border-slate-300 {
+    border-color: #475569;
+}
+
+/* ---------- Shadows ---------- */
+.dark .shadow-slate-200\/50 {
+    --tw-shadow-color: rgba(0, 0, 0, 0.4);
+}
+
+/* ---------- Hover states ---------- */
+.dark .hover\:bg-slate-100:hover {
+    background-color: #1e293b;
+}
+
+.dark .hover\:text-blue-600:hover {
+    color: #60a5fa;
+}
+
+.dark .hover\:bg-blue-700:hover {
+    background-color: #3b82f6;
+}
+
+.dark .hover\:text-black:hover {
+    color: #ffffff;
+}
+
+.dark .after\:bg-black::after {
+    background-color: #f8fafc;
+}
+
+/* ---------- Buttons (bg-neutral-900) ---------- */
+.dark .bg-neutral-900 {
+    background-color: #f8fafc;
+    color: #0f172a;
+}
+
+.dark .hover\:bg-neutral-800:hover {
+    background-color: #e2e8f0;
+}
+
+/* ---------- Button shadows (dark par halki glow) ---------- */
+.dark .shadow-md {
+    --tw-shadow-color: rgba(148, 163, 184, 0.25);
+}
+
+.dark .shadow-gray-600 {
+    --tw-shadow-color: rgba(148, 163, 184, 0.35);
+}
+
+
+/* ---------- 3D Button ---------- */
+.btn-3d {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    border-radius: 9999px;
+    font-weight: 600;
+    text-align: center;
+    cursor: pointer;
+    background-color: #171717;
+    color: #ffffff;
+    box-shadow:
+        0 4px 0 #14161b,
+        0 8px 16px rgba(0, 0, 0, 0.45),
+        inset 0 1px 0 rgba(255, 255, 255, 0.12);
+    transition: transform 0.15s, box-shadow 0.15s, background-color 0.15s;
+}
+
+.btn-3d:hover {
+    background-color: #262626;
+}
+
+.btn-3d:active {
+    transform: translateY(3px);
+    box-shadow:
+        0 1px 0 #14161b,
+        0 2px 6px rgba(0, 0, 0, 0.45),
+        inset 0 1px 0 rgba(255, 255, 255, 0.12);
+}
+
+/* ---------- Dark mode button ---------- */
+.dark .btn-3d {
+    background-color: #f8fafc;
+    color: #0f172a;
+    box-shadow:
+        0 4px 0 #94a3b8,
+        0 8px 16px rgba(148, 163, 184, 0.25),
+        inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+.dark .btn-3d:hover {
+    background-color: #e2e8f0;
+}
+
+.dark .btn-3d:active {
+    box-shadow:
+        0 1px 0 #94a3b8,
+        0 2px 6px rgba(148, 163, 184, 0.25),
+        inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+
+/* Hero Section Start */
+
+/* Left and right section animation */
+
+.child1 {
+    transform: translateX(-150%);
+    transition: transform 1s ease;
+}
+
+.child1.hide {
+    transform: translateX(0);
+}
+
+.child2 {
+    transform: translateX(150%);
+    transition: transform 1s ease;
+}
+
+.child2.hide {
+    transform: translateX(0);
+}
+
+
+/* Individual text animation */
+
+.hero-animate {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 0.5s ease;
+}
+
+.child1.hide .hero-animate {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* Show animation: 1 to 5 */
+
+.child1.hide .hero-delay-1 {
+    transition-delay: 0.2s;
+}
+
+.child1.hide .hero-delay-2 {
+    transition-delay: 0.4s;
+}
+
+.child1.hide .hero-delay-3 {
+    transition-delay: 0.6s;
+}
+
+.child1.hide .hero-delay-4 {
+    transition-delay: 0.8s;
+}
+
+.child1.hide .hero-delay-5 {
+    transition-delay: 1s;
+}
+
+
+/* Hide animation: 5 to 1 */
+
+.child1:not(.hide) .hero-delay-1 {
+    transition-delay: 1s;
+}
+
+.child1:not(.hide) .hero-delay-2 {
+    transition-delay: 0.8s;
+}
+
+.child1:not(.hide) .hero-delay-3 {
+    transition-delay: 0.6s;
+}
+
+.child1:not(.hide) .hero-delay-4 {
+    transition-delay: 0.4s;
+}
+
+.child1:not(.hide) .hero-delay-5 {
+    transition-delay: 0.2s;
+}
+
+/* ---------- Typing animation ---------- */
+.typing {
+    position: relative;
+    display: inline-block;
+}
+
+.typing-text {
+    display: inline-block;
+    white-space: nowrap;
+    animation: typing 6s infinite;
+}
+
+/* Cursor */
+.typing::after {
+    content: "";
+    position: absolute;
+    top: 8%;
+    left: 0;
+    margin-left: 0.15em;
+    width: max(3px, 0.1em);
+    height: 84%;
+    background-color: currentColor;
+    animation: cursor-move 6s infinite, blink 0.7s step-end infinite;
+}
+
+/* 26 = text letters */
+@keyframes typing {
+    0% {
+        clip-path: inset(-20% 100% -20% 0);
+        animation-timing-function: steps(26);
+    }
+
+    40% {
+        clip-path: inset(-20% 0 -20% 0);
+    }
+
+    60% {
+        clip-path: inset(-20% 0 -20% 0);
+        animation-timing-function: steps(26);
+    }
+
+    90%,
+    100% {
+        clip-path: inset(-20% 100% -20% 0);
+    }
+}
+
+@keyframes cursor-move {
+    0% {
+        left: 0;
+        animation-timing-function: steps(26);
+    }
+
+    40% {
+        left: 100%;
+    }
+
+    60% {
+        left: 100%;
+        animation-timing-function: steps(26);
+    }
+
+    90%,
+    100% {
+        left: 0;
+    }
+}
+
+@keyframes blink {
+    50% {
+        opacity: 0;
+    }
+}
+
+/* Hero Section End */
+
+
+/* Education Section Start */
+
+.education-animate {
+    opacity: 0;
+    transform: translateY(40px);
+    animation: slideUp 1s ease forwards;
+}
+
+.education-animate:nth-child(1) {
+    animation-delay: 0s;
+}
+
+.education-animate:nth-child(2) {
+    animation-delay: 1s;
+}
+
+.education-animate:nth-child(3) {
+    animation-delay: 2s;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Education Section End */
+
+
+/* About Section Start */
+
+/* ---------- About page animation ---------- */
+.about-animate {
+    opacity: 0;
+    transform: translateY(40px);
+    animation: aboutSlideUp 0.7s ease forwards;
+}
+
+/* Text section childs delay  */
+.about-list>.about-animate:nth-child(1) {
+    animation-delay: 0.7s;
+}
+
+.about-list>.about-animate:nth-child(2) {
+    animation-delay: 1.4s;
+}
+
+.about-list>.about-animate:nth-child(3) {
+    animation-delay: 2.1s;
+}
+
+.about-list>.about-animate:nth-child(4) {
+    animation-delay: 2.8s;
+}
+
+.about-list>.about-animate:nth-child(5) {
+    animation-delay: 3.5s;
+}
+
+.about-list>.about-animate:nth-child(6) {
+    animation-delay: 4.2s;
+}
+
+/* Tagline */
+.about-list>.about-animate:nth-child(9) {
+    animation-delay: 7.35s;
+}
+
+/* Stats, skills and social links 1 by 1 */
+.stagger>* {
+    animation: aboutSlideUp 0.7s ease backwards;
+    animation-delay: calc(var(--start) + var(--i, 0) * var(--step));
+}
+
+.stats-list {
+    --start: 4.9s;
+    --step: 0.2s;
+}
+
+.skills-list {
+    --start: 5.6s;
+    --step: 0.15s;
+}
+
+.social-list {
+    --start: 8.05s;
+    --step: 0.2s;
+}
+
+.stagger> :nth-child(2) {
+    --i: 1;
+}
+
+.stagger> :nth-child(3) {
+    --i: 2;
+}
+
+.stagger> :nth-child(4) {
+    --i: 3;
+}
+
+.stagger> :nth-child(5) {
+    --i: 4;
+}
+
+.stagger> :nth-child(6) {
+    --i: 5;
+}
+
+.stagger> :nth-child(7) {
+    --i: 6;
+}
+
+.stagger> :nth-child(8) {
+    --i: 7;
+}
+
+@keyframes aboutSlideUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* About Section End */
